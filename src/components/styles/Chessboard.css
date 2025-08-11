@@ -1,0 +1,40 @@
+.chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 60px);
+    width: fit-content;
+    margin: 40px auto;
+    border: 2px solid #333;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    position: relative;
+}
+
+.light {
+    background-color: #eeeed2;
+}
+
+.dark {
+    background-color: #769656;
+}
+
+.selected {
+    outline: 3px solid white;
+    outline-offset: -2px;
+    box-shadow: 0 0 0 2px white;
+    z-index: 1;
+}
+.piece {
+    width: 48px;
+    height: 48px;
+    pointer-events: none;
+    user-select: none;
+}
