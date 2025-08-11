@@ -5,7 +5,6 @@ import './index.css';
 function App() {
     return (
         <div className="app-container">
-            <h1>♟️ React + Vite Chess</h1>
             <Chessboard />
         </div>
     );
