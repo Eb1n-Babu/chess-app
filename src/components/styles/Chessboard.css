@@ -1,10 +1,31 @@
+.game-container {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.restart-button {
+    margin: 10px;
+    padding: 8px 16px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.restart-button:hover {
+    background-color: #d32f2f;
+}
+
 .chessboard {
     display: grid;
     grid-template-columns: repeat(8, 60px);
     width: fit-content;
-    margin: 40px auto;
+    margin: 20px auto;
     border: 2px solid #333;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
 }
 
 .square {
@@ -14,7 +35,7 @@
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease, outline 0.2s ease;
     position: relative;
 }
 
@@ -32,6 +53,7 @@
     box-shadow: 0 0 0 2px white;
     z-index: 1;
 }
+
 .piece {
     width: 48px;
     height: 48px;
